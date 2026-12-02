@@ -1,5 +1,5 @@
 # Multiplication-table_gen
-# Multiplication Table Generator
+
 
 A simple Python program that prints the multiplication table of any number up to a custom range.
 
